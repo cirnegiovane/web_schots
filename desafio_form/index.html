@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="pt">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Desafio Form</title>
+  </head>
+  <body>
+    <h1>Formulário de Inscrição</h1>
+
+    <form action="" method="post">
+      <label for="nome">Nome:</label>
+      <input
+        type="text"
+        maxlength="50"
+        id="nome"
+        placeholder="Fulano da Silva"
+      />
+      <br />
+      <label for="email">Email:</label>
+      <input name="" type="email" id="email" required />
+      <button type="button">Verificar email</button>
+      <br />
+      <label for="senha">Senha:</label>
+      <input name="" type="password" id="senha" minlength="8" />
+      <br />
+      <label for="familia">Quantas pessoas moram com você?:</label>
+      <input name="" type="number" min="0" id="familia" />
+      <br />
+      <label for="nascimento">Data de Nascimento</label>
+      <input name="" type="date" id="nascimento" max="2016-01-01" />
+      <br />
+      <label for="expediente">Início do seu expediente:</label>
+      <input name="" type="time" id="expediente" />
+      <br />
+      <label for="visita">Próxima visita à sede:</label>
+      <input name="" type="datetime-local" id="visita" />
+      <br />
+      <label for="wpp">Whatsapp:</label>
+      <input
+        type="tel"
+        id="wpp"
+        pattern="^\(\d{2}\)\d{9}$"
+        placeholder="(21) 999999999"
+      />
+      <br />
+      <label for="linkedin">LinkedIn:</label>
+      <input
+        type="url"
+        id="linkedin"
+        placeholder="https://www.linkedin.com/in/fulano-da-silva"
+      />
+      <br />
+      <label for="cor">Cor do uniforme:</label>
+      <input name="" type="color" id="cor" />
+      <br />
+      <label for="pretsalarial">Pretensão salarial:</label>
+      <input name="" type="range" id="pretsalarial" />
+      <br />
+      <label for="cv">Currículo:</label>
+      <input name="" type="file" id="cv" />
+      <br />
+      <fieldset>
+        <legend>Você é:</legend>
+        <label><input type="radio" name="radio" value="homem" /> Homem</label>
+        <label><input type="radio" name="radio" value="mulher" /> Mulher</label>
+        <label><input type="radio" name="radio" value="outro" /> Outro</label>
+      </fieldset>
+      <br />
+      <input name="" type="checkbox" id="terms" />
+      <label for="terms"
+        >Aceito que a Instituição use meus dados pessoais para pesquisas
+        internas</label
+      >
+      <br />
+      <input name="" type="hidden" id="UUID" />
+      <label>Pesquise no LinkedIn da Instituição:</label>
+      <input name="" type="search" id="teste" />
+      <br />
+    </form>
+  </body>
+</html>
