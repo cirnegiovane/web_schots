@@ -7,10 +7,11 @@
     <link rel="stylesheet" href="styles.css" />
   </head>
   <body>
-    <form action="" method="post">
+    <form autocomplete="on" action="" method="post">
       <h1 id="titulo">Formulário de Inscrição</h1>
       <label for="nome">Nome:</label>
       <input
+        aria-required="true"
         class="caixa_dialogo"
         type="text"
         maxlength="50"
@@ -20,6 +21,7 @@
 
       <label for="email">Email:</label>
       <input
+        aria-required="true"
         class="caixa_dialogo"
         name=""
         type="email"
@@ -30,6 +32,7 @@
 
       <label for="senha">Senha:</label>
       <input
+        aria-required="true"
         class="caixa_dialogo"
         name=""
         placeholder="Digite uma senha forte"
@@ -38,11 +41,26 @@
         minlength="8"
       />
 
+      <label for="ecivil">Estado civil</label>
+      <select aria-required="true" id="ecivil" name="estado_civil" required>
+        <option value="" disabled selected>Selecione...</option>
+        <option value="solteiro">Solteiro</option>
+        <option value="casado">Casado</option>
+      </select>
+
       <label for="familia">Quantas pessoas moram com você?:</label>
-      <input class="caixa_dialogo" name="" type="number" min="0" id="familia" />
+      <input
+        aria-required="true"
+        class="caixa_dialogo"
+        name=""
+        type="number"
+        min="0"
+        id="familia"
+      />
 
       <label for="nascimento">Data de Nascimento</label>
       <input
+        aria-required="true"
         name=""
         class="caixa_dialogo"
         type="date"
@@ -51,22 +69,36 @@
       />
 
       <label for="expediente">Início do seu expediente:</label>
-      <input class="caixa_dialogo" name="" type="time" id="expediente" />
+      <input
+        aria-required="true"
+        class="caixa_dialogo"
+        name=""
+        type="time"
+        id="expediente"
+      />
 
       <label for="visita">Próxima visita à sede:</label>
-      <input class="caixa_dialogo" name="" type="datetime-local" id="visita" />
+      <input
+        aria-required="true"
+        class="caixa_dialogo"
+        name=""
+        type="datetime-local"
+        id="visita"
+      />
 
       <label for="wpp">Whatsapp:</label>
       <input
+        aria-required="true"
         class="caixa_dialogo"
         type="tel"
         id="wpp"
         pattern="^\(\d{2}\)\d{9}$"
-        placeholder="(21) 999999999"
+        placeholder="(21)999999999"
       />
 
       <label for="linkedin">LinkedIn:</label>
       <input
+        aria-required="true"
         class="caixa_dialogo"
         type="url"
         id="linkedin"
@@ -74,30 +106,52 @@
       />
 
       <label for="cor">Cor do uniforme:</label>
-      <input name="" type="color" id="cor" />
+      <input aria-required="true" name="" type="color" id="cor" />
 
       <label for="pretsalarial">Pretensão salarial:</label>
-      <input name="" type="range" id="pretsalarial" />
+      <input
+        aria-required="true"
+        name=""
+        type="range"
+        step="50"
+        id="pretsalarial"
+      />
 
       <label for="cv">Currículo:</label>
-      <input name="" type="file" id="cv" />
+      <input aria-required="true" name="" type="file" id="cv" />
 
       <fieldset>
         <legend>Você é:</legend>
-        <label><input type="radio" name="radio" value="homem" /> Homem</label>
-        <label><input type="radio" name="radio" value="mulher" /> Mulher</label>
-        <label><input type="radio" name="radio" value="outro" /> Outro</label>
+        <label for="h"
+          ><input type="radio" name="radio" id="h" value="homem" /> Homem</label
+        >
+        <label for="m"
+          ><input type="radio" name="radio" id="m" value="mulher" />
+          Mulher</label
+        >
+        <label for="o"
+          ><input type="radio" name="radio" id="o" value="outro" /> Outro</label
+        >
       </fieldset>
+      <label for="sobre">Sobre você:</label>
+      <textarea
+        id="sobre"
+        placeholder="Conte um pouco da sua história!"
+      ></textarea>
 
-      <input name="" type="checkbox" id="terms" />
-      <label for="terms"
-        >Aceito que a Instituição use meus dados pessoais para pesquisas
-        internas</label
-      >
+      <input aria-required="true" name="" type="hidden" id="UUID" />
 
-      <input name="" type="hidden" id="UUID" />
-      <label>Pesquise no LinkedIn da Instituição:</label>
-      <input class="caixa_dialogo" name="" type="search" id="teste" />
+      <label for="pesquisa">Pesquise no LinkedIn da Instituição:</label>
+      <input id="pesquisa" class="caixa_dialogo" name="" type="search" />
+
+      <div id="check">
+        <input aria-required="true" name="" type="checkbox" id="terms" />
+        <label id="check_label" for="terms"
+          >Aceito que a Instituição use meus dados pessoais para pesquisas
+          internas</label
+        >
+      </div>
+      <button id="submit_button" type="submit">Enviar</button>
     </form>
   </body>
 </html>
