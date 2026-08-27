@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dashboard Financeiro - Vite Demo</title>
+    <link rel="stylesheet" href="./src/style.css" />
+  </head>
+  <body>
+    <div id="app">
+      <header>
+        <h1>Painel de Moedas (Vite Native ESM)</h1>
+        <p>Demonstração de HMR, Dynamic Imports e Processamento de Módulos</p>
+      </header>
+
+      <main>
+        <section class="card">
+          <h2>Cotações em Tempo Real</h2>
+          <div id="rates-container">Carregando dados...</div>
+          <button id="btn-load-chart">
+            Carregar Módulo de Análise (Lazy Load)
+          </button>
+        </section>
+
+        <section id="chart-container" class="card hidden"></section>
+      </main>
+    </div>
+    <script type="module" src="./src/main.js"></script>
+  </body>
+</html>
